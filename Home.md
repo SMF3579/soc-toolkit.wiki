@@ -1,0 +1,1 @@
+Greetings from the SOC Toolkit wiki! This toolkit was designed for non-rooted Android phones and its tools, which can be installed via Termux, are meant to help both the red and blue teams gain their SOC certifications and learn the fundamentals of ethical hacking.
